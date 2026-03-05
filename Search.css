@@ -7,12 +7,6 @@
     --transition-speed: 0.3s;
 }
 
-body {
-    background-color: var(--bg-color);
-    font-family: 'Arial', sans-serif;
-    color: white;
-}
-
 .search-container {
     display: flex;
     justify-content: center;
